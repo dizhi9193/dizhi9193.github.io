@@ -37,12 +37,12 @@ var emails = [
 ];
 
 var urls=[
-	'gcpfpqlpf.cc',
-	'gwpaxgqnu.cc',
-	'yiygftzog.cc',
+	'fesxcmur.cc',
+	'awfxtakuh.cc',
+	'ljrfpnbhx.cc',
 ];                                                                                                                  
 
-var JumpPage="https://91porna101.com";
+var JumpPage="https://91porna102.com";
 
 var newestUrls = [];
 
