@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'ioeltlpa.cc',
 	'sfbvpqduk.cc',
-	'atnzjhyb.cc',
-	'rrgkbxsko.cc',
+	'tputogzgf.cc',
 ];                                                                                                                  
 
 var JumpPage="https://91porna107.com";
